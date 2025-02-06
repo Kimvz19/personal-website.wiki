@@ -1,1 +1,1 @@
-Overview van de minor webdesign & development
+Minor webdesign & development
