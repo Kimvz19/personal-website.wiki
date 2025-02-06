@@ -10,3 +10,4 @@ link tryout met behulp van chatGPT : https://chatgpt.com/share/67a4a79a-3dd8-800
 De website die ik ga gebruiken om 3D creaties in te maken : https://spline.design/ios#native-3d-embeds
 
 claw machine in spline : https://app.spline.design/file/2375ad54-4b3c-4732-a696-cc7a3f59d4e4
+Claw machine gripper : https://app.spline.design/file/2375ad54-4b3c-4732-a696-cc7a3f59d4e4 , https://my.spline.design/clawmachine-eb7a6386047e768818c5e1773dacfbd8/
