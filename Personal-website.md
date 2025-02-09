@@ -15,3 +15,6 @@ Claw machine gripper : https://app.spline.design/file/2375ad54-4b3c-4732-a696-cc
 
 ## Inputveld & buttons
 Informatie inputveld https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input
+
+
+## Gradient background
