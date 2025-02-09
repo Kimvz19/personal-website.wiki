@@ -18,5 +18,7 @@ Informatie inputveld https://developer.mozilla.org/en-US/docs/Web/HTML/Element/i
 
 
 ## Gradient background
+https://mycolor.space/gradient3?ori=to+left+top&hex=%23D16BA5&hex2=%2386A8E7&hex3=%23FBEEFE&submit=submit
+
 ## 3D Name in css 
 https://codepen.io/ryandsouza13/pen/yEBJQV
