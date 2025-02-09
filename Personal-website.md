@@ -23,3 +23,7 @@ https://chatgpt.com/share/67a8dee5-6498-8000-8506-31412bf63318 door middel van c
 
 ## 3D Name in css 
 https://codepen.io/ryandsouza13/pen/yEBJQV
+
+
+## checkbox met nummers 
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox
