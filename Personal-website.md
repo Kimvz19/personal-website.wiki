@@ -29,4 +29,5 @@ https://codepen.io/ryandsouza13/pen/yEBJQV
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox
 
 
-## Producten in de vending machine
+## Producten in de vending machine]
+12 producten met persoonlijke code, zelf de producten nog maken in procreate
