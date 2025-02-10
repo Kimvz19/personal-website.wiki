@@ -27,3 +27,6 @@ https://codepen.io/ryandsouza13/pen/yEBJQV
 
 ## checkbox met nummers 
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox
+
+
+## Producten in de vending machine
